@@ -26,7 +26,7 @@ from langchain_core.messages import (
 from langchain_groq import ChatGroq
 #from tools.tavily_tool import tavily_search
 from tools.flight_tool import search_flights
-from mcp_client_test import 
+from mcp_client_test import tavily_mcp_search
 
 
 def get_database_url():
