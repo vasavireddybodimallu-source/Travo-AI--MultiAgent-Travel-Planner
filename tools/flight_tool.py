@@ -470,8 +470,7 @@ def search_flights(query: str, limit: int = 10):
     if not API_KEY:
         return (
             "Flight API error: AVIATIONSTACK_API_KEY is missing.\n"
-            "Please add this in your .env file:\n"
-            "AVIATIONSTACK_API_KEY=your_api_key_here"
+            "Please add your key to the .env file."
         )
 
     dep_iata, arr_iata = parse_route(query)
@@ -530,7 +529,32 @@ def search_flights(query: str, limit: int = 10):
     elif arr_iata:
         route_info = f"Live flights to {arr_iata}"
 
-    formatted_flights = [format_flight(flight) for flight in flight_data[:limit]]
+
+    # Remove duplicate codeshare flights
+    unique_flights = []
+    seen_flights = set()
+
+    for flight in flight_data:
+        departure_time = flight.get("departure", {}).get("scheduled")
+        arrival_time = flight.get("arrival", {}).get("scheduled")
+
+        # Identify duplicate flights using route and schedule
+        key = (
+            flight.get("departure", {}).get("iata"),
+            flight.get("arrival", {}).get("iata"),
+            departure_time,
+            arrival_time
+        )
+
+        if key not in seen_flights:
+            seen_flights.add(key)
+            unique_flights.append(flight)
+
+    # Format flight information
+    formatted_flights = [
+        format_flight(flight)
+        for flight in unique_flights[:limit]
+    ]
 
     return f"{route_info}\n\n" + "\n\n---\n\n".join(formatted_flights)
 

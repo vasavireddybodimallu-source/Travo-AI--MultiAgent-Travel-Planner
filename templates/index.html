@@ -1,0 +1,745 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#B9B8FF">
+
+    <title>Travo — Your Next Journey Starts Here</title>
+
+    <meta name="description"
+          content="Plan your next adventure with Travo, your AI-powered multi-agent travel planner.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CINEMATIC INTRO
+    ====================================== -->
+
+    <section id="introScreen" class="intro-screen">
+
+        <div class="intro-glow intro-glow-one"></div>
+        <div class="intro-glow intro-glow-two"></div>
+
+        <div class="intro-content">
+
+            <div class="intro-brand">travo<span>.</span></div>
+
+            <p class="intro-tagline">
+                The world is waiting for you.
+            </p>
+
+            <div class="intro-window">
+
+                <div class="window-sky">
+
+                    <div class="sky-sun"></div>
+
+                    <div class="sky-cloud cloud-one">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="sky-cloud cloud-two">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="sky-horizon"></div>
+
+                    <div class="sky-hills hill-one"></div>
+                    <div class="sky-hills hill-two"></div>
+
+                    <div class="flying-plane">
+                        ✈
+                    </div>
+
+                </div>
+
+                <div class="window-frame"></div>
+
+            </div>
+
+            <p class="intro-bottom-text">
+                Your journey begins in the clouds...
+            </p>
+
+        </div>
+
+        <button id="skipIntro" class="skip-intro">
+            Skip intro <span>→</span>
+        </button>
+
+    </section>
+
+
+    <!-- =====================================
+         MAIN WEBSITE
+    ====================================== -->
+
+    <main id="mainWebsite" class="main-website">
+
+        <!-- NAVIGATION -->
+
+        <header class="navbar">
+
+            <a href="#" class="nav-logo">
+                travo<span>.</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#planner">Plan a trip</a>
+                <a href="#destinations">Destinations</a>
+            </nav>
+
+            <a href="#planner" class="nav-button">
+                Start planning <span>↗</span>
+            </a>
+
+        </header>
+
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section id="home" class="hero-section">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span class="hero-label-dot"></span>
+                    YOUR AI TRAVEL COMPANION
+                </div>
+
+                <h1>
+                    Somewhere new.
+                    <br>
+                    <span>Something unforgettable.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Dream about the destination. Tell us what you love.
+                    Let your AI travel team bring the whole journey together.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#planner" class="primary-button">
+                        Plan my journey <span>↗</span>
+                    </a>
+
+                    <a href="#destinations" class="secondary-button">
+                        Explore destinations
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span>✦</span>
+                    Flights, stays and itineraries — all in one place.
+                </div>
+
+            </div>
+
+
+            <!-- DESTINATION IMAGE GALLERY -->
+
+            <div class="hero-gallery">
+
+                <div class="gallery-card gallery-paris">
+                    <img
+                        src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85"
+                        alt="Paris Eiffel Tower"
+                    >
+                    <div class="gallery-overlay">
+                        <span>01 / EUROPE</span>
+                        <h3>Paris, France</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-bali">
+                    <img
+                        src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85"
+                        alt="Bali tropical landscape"
+                    >
+                    <div class="gallery-overlay">
+                        <span>02 / ASIA</span>
+                        <h3>Bali, Indonesia</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-kyoto">
+                    <img
+                        src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85"
+                        alt="Kyoto Japan"
+                    >
+                    <div class="gallery-overlay">
+                        <span>03 / JAPAN</span>
+                        <h3>Kyoto, Japan</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-decoration decoration-one">
+                    ✳
+                </div>
+
+                <div class="gallery-decoration decoration-two">
+                    <span>LET'S</span>
+                    <strong>GO!</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             TRAVEL PLANNER
+        ====================================== -->
+
+        <section id="planner" class="planner-section">
+
+            <div class="section-heading">
+
+                <div class="section-eyebrow">
+                    <span></span> THE ADVENTURE STARTS HERE
+                </div>
+
+                <h2>
+                    Where shall we <span>take you?</span>
+                </h2>
+
+                <p>
+                    Give us a few details. Your AI travel team will handle the planning.
+                </p>
+
+            </div>
+
+
+            <div class="planner-card">
+
+                <div class="planner-card-top">
+
+                    <div>
+                        <span class="planner-step">YOUR JOURNEY</span>
+                        <h3>Let's plan something beautiful.</h3>
+                    </div>
+
+                    <div class="planner-decoration">✈</div>
+
+                </div>
+
+
+                <!-- ROUTE DETAILS -->
+
+                <div class="planner-grid">
+
+                    <div class="form-group city-group">
+
+                        <label for="fromCityInput">
+                            <span class="field-icon">↗</span>
+                            FROM
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fromCityInput"
+                            placeholder="Departure city"
+                            autocomplete="off"
+                        >
+
+                        <div
+                            id="fromSuggestions"
+                            class="suggestions-list"
+                        ></div>
+
+                    </div>
+
+
+                    <div class="route-arrow">
+                        <span>→</span>
+                    </div>
+
+
+                    <div class="form-group city-group">
+
+                        <label for="toCityInput">
+                            <span class="field-icon">⌖</span>
+                            GOING TO
+                        </label>
+
+                        <input
+                            type="text"
+                            id="toCityInput"
+                            placeholder="Where do you want to go?"
+                            autocomplete="off"
+                        >
+
+                        <div
+                            id="toSuggestions"
+                            class="suggestions-list"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TRAVEL DATES -->
+
+                <div class="planner-grid date-grid">
+
+                    <div class="form-group">
+
+                        <label for="departureDate">
+                            <span class="field-icon">▣</span>
+                            DEPARTURE DATE
+                        </label>
+
+                        <input
+                            type="date"
+                            id="departureDate"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="returnDate">
+                            <span class="field-icon">▣</span>
+                            RETURN DATE
+                        </label>
+
+                        <input
+                            type="date"
+                            id="returnDate"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- BUDGET -->
+
+                <div class="form-group budget-group">
+
+                    <label for="budgetInput">
+                        <span class="field-icon">₹</span>
+                        YOUR TOTAL BUDGET
+                    </label>
+
+                    <select id="budgetInput">
+
+                        <option value="" selected disabled>
+                            Select your budget
+                        </option>
+
+                        <option value="₹10,000–₹20,000">
+                            ₹10,000 – ₹20,000
+                        </option>
+
+                        <option value="₹20,000–₹30,000">
+                            ₹20,000 – ₹30,000
+                        </option>
+
+                        <option value="₹30,000–₹40,000">
+                            ₹30,000 – ₹40,000
+                        </option>
+
+                        <option value="₹40,000–₹50,000">
+                            ₹40,000 – ₹50,000
+                        </option>
+
+                        <option value="₹50,000–₹60,000">
+                            ₹50,000 – ₹60,000
+                        </option>
+
+                        <option value="₹60,000–₹80,000">
+                            ₹60,000 – ₹80,000
+                        </option>
+
+                        <option value="₹80,000–₹1,00,000">
+                            ₹80,000 – ₹1,00,000
+                        </option>
+
+                        <option value="Above ₹1,00,000">
+                            Above ₹1,00,000
+                        </option>
+
+                        <option value="custom">
+                            Enter your own budget
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- CUSTOM BUDGET -->
+
+                <div
+                    id="customBudgetGroup"
+                    class="form-group custom-budget-group hidden"
+                >
+
+                    <label for="customBudgetInput">
+                        ENTER YOUR BUDGET (IN INR)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="customBudgetInput"
+                        placeholder="Example: 75000"
+                        min="1"
+                    >
+
+                </div>
+
+
+                <!-- TRAVEL PREFERENCES -->
+
+                <div class="form-group preferences-group">
+
+                    <div class="preferences-label-row">
+
+                        <label for="userInput">
+                            <span class="field-icon">✧</span>
+                            WHAT WOULD YOU LIKE TO PLAN?
+                        </label>
+
+                        <span class="optional-label">
+                            YOUR TRAVEL VIBE
+                        </span>
+
+                    </div>
+
+
+                    <div class="voice-input-wrap">
+
+                        <textarea
+                            id="userInput"
+                            rows="5"
+                            placeholder="Tell us about your dream trip...&#10;&#10;For example: I want to plan a romantic 5-day trip to Paris with beautiful cafes, sightseeing, shopping and a memorable evening near the Eiffel Tower."
+                        ></textarea>
+
+                        <button
+                            type="button"
+                            id="micBtn"
+                            class="mic-button"
+                            aria-label="Speak your travel preferences"
+                            title="Speak your travel preferences"
+                        >
+
+                            <svg
+                                class="mic-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <rect
+                                    x="9"
+                                    y="2"
+                                    width="6"
+                                    height="12"
+                                    rx="3"
+                                ></rect>
+
+                                <path d="M5 10v2a7 7 0 0 0 14 0v-2"></path>
+                                <path d="M12 19v3"></path>
+                                <path d="M8 22h8"></path>
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                    <p id="micStatus" class="mic-status">
+                        <span>🎙</span>
+                        Tap the microphone to describe your trip by voice.
+                    </p>
+
+                </div>
+
+
+                <!-- PLAN BUTTON -->
+
+                <div class="planner-submit-area">
+
+                    <button
+                        type="button"
+                        id="sendBtn"
+                        class="plan-button"
+                    >
+
+                        <span id="btnText">
+                            Create my travel plan
+                        </span>
+
+                        <span id="btnLoader" class="btn-loader hidden"></span>
+
+                        <span class="plan-button-arrow">↗</span>
+
+                    </button>
+
+                    <p class="planner-disclaimer">
+                        Powered by AI agents. Your next adventure is just a plan away.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             DESTINATIONS
+        ====================================== -->
+
+        <section id="destinations" class="destinations-section">
+
+            <div class="destinations-heading">
+
+                <div>
+                    <div class="section-eyebrow">
+                        <span></span> A LITTLE INSPIRATION
+                    </div>
+
+                    <h2>
+                        The world is <span>calling.</span>
+                    </h2>
+                </div>
+
+                <p>
+                    A few places to make your imagination wander.
+                </p>
+
+            </div>
+
+
+            <div class="destination-grid">
+
+                <article class="destination-card">
+
+                    <div class="destination-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=85"
+                            alt="Paris city view"
+                            loading="lazy"
+                        >
+
+                        <span class="destination-number">01</span>
+                    </div>
+
+                    <div class="destination-info">
+                        <div>
+                            <span>FRANCE · EUROPE</span>
+                            <h3>Paris</h3>
+                        </div>
+
+                        <span class="destination-arrow">↗</span>
+                    </div>
+
+                </article>
+
+
+                <article class="destination-card">
+
+                    <div class="destination-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85"
+                            alt="Bali tropical scenery"
+                            loading="lazy"
+                        >
+
+                        <span class="destination-number">02</span>
+                    </div>
+
+                    <div class="destination-info">
+                        <div>
+                            <span>INDONESIA · ASIA</span>
+                            <h3>Bali</h3>
+                        </div>
+
+                        <span class="destination-arrow">↗</span>
+                    </div>
+
+                </article>
+
+
+                <article class="destination-card">
+
+                    <div class="destination-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85"
+                            alt="Kyoto traditional streets"
+                            loading="lazy"
+                        >
+
+                        <span class="destination-number">03</span>
+                    </div>
+
+                    <div class="destination-info">
+                        <div>
+                            <span>JAPAN · ASIA</span>
+                            <h3>Kyoto</h3>
+                        </div>
+
+                        <span class="destination-arrow">↗</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             RESULTS SECTION
+        ====================================== -->
+
+        <section
+            id="resultSection"
+            class="result-section hidden"
+        >
+
+            <div class="result-heading">
+
+                <div class="section-eyebrow">
+                    <span></span> YOUR JOURNEY, CREATED
+                </div>
+
+                <h2>
+                    Your next adventure <span>awaits.</span>
+                </h2>
+
+                <p>
+                    Your AI travel team has put together your travel plan.
+                </p>
+
+            </div>
+
+
+            <div id="threadInfo" class="thread-info"></div>
+
+
+            <div class="result-card">
+
+                <div class="result-card-header">
+
+                    <div>
+                        <span class="result-label">YOUR PERSONAL TRAVEL PLAN</span>
+                        <h3>Let's make it happen.</h3>
+                    </div>
+
+                    <div class="result-actions">
+
+                        <button
+                            type="button"
+                            class="result-action-button"
+                            onclick="copyResult()"
+                        >
+                            <span>▣</span> Copy
+                        </button>
+
+                        <button
+                            type="button"
+                            class="result-action-button download-button"
+                            onclick="downloadPDF()"
+                        >
+                            <span>↓</span> Download PDF
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div id="pdfContent">
+
+                    <div id="resultBox" class="result-box">
+                        Your travel plan will appear here.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <footer class="footer">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    travo<span>.</span>
+
+                    <p>
+                        Less planning stress.
+                        More passport stamps.
+                    </p>
+                </div>
+
+                <div class="footer-message">
+                    <span>MADE FOR THE LOVE OF TRAVEL</span>
+                    <h3>Go where your heart takes you.</h3>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>© 2026 Travo. All journeys begin with a dream.</p>
+
+                <a href="#home">
+                    Back to top ↑
+                </a>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =====================================
+         JAVASCRIPT LIBRARIES
+    ====================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js"></script>
+
+    <!-- YOUR WEBSITE JAVASCRIPT -->
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
