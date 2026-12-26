@@ -1840,3 +1840,26 @@ img {
     }
 
 }
+// Close city suggestions when clicking outside
+document.addEventListener("click", function (event) {
+    const fromInput = document.getElementById("fromCityInput");
+    const toInput = document.getElementById("toCityInput");
+    const fromList = document.getElementById("fromSuggestions");
+    const toList = document.getElementById("toSuggestions");
+
+    if (
+        !fromInput.contains(event.target) &&
+        !fromList.contains(event.target)
+    ) {
+        fromList.innerHTML = "";
+        fromList.classList.remove("show");
+    }
+
+    if (
+        !toInput.contains(event.target) &&
+        !toList.contains(event.target)
+    ) {
+        toList.innerHTML = "";
+        toList.classList.remove("show");
+    }
+});
